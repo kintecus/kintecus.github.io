@@ -6,11 +6,11 @@ layout: "about"
 
 I tinker with all kinds of stuff: coding POCs with Claude Code, ambient patches in VCV Rack, videos for my friend's flamenco school in Krakow. For a living I'm a product manager, ten years of it, nine in ad tech, mostly on data, reporting, and integration products. These days I write a lot of the code too. Ukrainian, studied chemistry in Kyiv, in Poland since 2014. Married, three kids.
 
-## Now
+## Since 2025
 
-I co-founded [Satori Ads](https://satoriads.com) in 2025 with two other ad tech people. Our ads put a coupon or loyalty card straight into Apple or Google Wallet instead of sending you to a landing page. Since the start of 2026 I've built all of its new product work, front end and back end, as PM and engineer in one seat.
+I co-founded [Satori Ads](https://satoriads.com) in 2025 with two other ad tech people, a first startup for all three of us. Our ads put a coupon or loyalty card straight into Apple or Google Wallet instead of sending you to a landing page. The first question was whether ad platforms would allow that at all, since the industry treats anything other than a landing page or an app store as risky. We ran our own test campaigns to find out, then signed on an ad platform, a DSP, and an ad server as partners. We're now in WPP's startup accelerator.
 
-On our first paid pilot, 897 of 1,906 ad clicks were link-preview bots, and each one spent a real coupon from the advertiser's limited pool. I blocked them and added a job that returns unclaimed coupons. Production had no database backups when I took over; now it has nightly ones, an alert when a night is missed, and a restore tested against live data. Right now we're replacing a Krakow pizzeria's paper punch card with a wallet loyalty card, and we're in WPP's startup accelerator.
+In a three-person company the job is whatever comes next: registering the company, negotiating partnerships, putting together dozens of brand demos for sales meetings. Over time the roles settled, with one co-founder on business development and me on product and code. Since the start of 2026 I've built all of Satori's new product work, front end and back end, as PM and engineer in one seat. Deciding what to build and building it happen in the same head, with no spec handed off in between, and I also own the parts nobody puts on a roadmap, like deploys, monitoring, and backups.
 
 In 2025 I also worked part-time as a TPM at an ad tech services firm, where I took over a client's DSP build that was half done and three months late, then managed delivery of 12+ features. More on [/work](/work).
 
@@ -32,7 +32,7 @@ Five years at a [photo production studio](https://www.behance.net/haizon_com) in
 
 ## Outside work
 
-Photography came first. I'd been shooting for about a year when I met a producer at a university party, a friend of a friend, and showed him my photos. He told me exactly what was wrong with it, and when he opened his own studio a while later, he asked me to join. That became the five years above, and the people from that studio are still some of my closest friends. I still shoot: my photos on [Unsplash](https://unsplash.com/@kintecus) have passed 42 million views.
+Photography came first. I'd been shooting for about a year when I met a producer at a university party, a friend of a friend, and showed him my photos. He told me exactly what was wrong with it, and when he opened his own studio a while later, he asked me to join. That became the five years above, and the people from that studio are still some of my closest friends. I still shoot: my photos on [Unsplash](https://unsplash.com/@kintecus) have passed 40 million views and counting.
 
 Music is the other one. An EP-133 sampler, a Volca Drum, a Kawai piano, Logic Pro, and VCV Rack, for weird electronic stuff I mostly keep to myself.
 
