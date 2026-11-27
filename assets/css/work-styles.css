@@ -144,22 +144,6 @@
   color: var(--secondary-color);
 }
 
-/* Metric chips */
-.work-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.work-chip {
-  display: inline-block;
-  font-size: 0.78rem;
-  padding: 0.1em 0.5em;
-  border: 1px solid var(--accent-color);
-  color: var(--accent-color);
-  white-space: nowrap;
-}
-
 /* Compact grid of smaller projects */
 .work-more {
   margin-bottom: 2.5rem;
@@ -238,13 +222,5 @@
 
   .work-more-grid {
     grid-template-columns: 1fr;
-  }
-
-  .work-chips {
-    gap: 0.3rem;
-  }
-
-  .work-chip {
-    white-space: normal;
   }
 }
